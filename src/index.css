@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #F7F3F0;
+  --color-ink: #1A1A1A;
+  --color-accent: #A68D6A;
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .header-gia {
+    font-family: var(--font-serif);
+    font-size: clamp(120px, 20vw, 240px);
+    line-height: 0.8;
+    letter-spacing: -0.05em;
+    font-weight: 400;
+  }
+
+  .main-visual-shape {
+    border-radius: 400px 400px 0 0;
+  }
+
+  .fine-line {
+    height: 1px;
+    background-color: var(--color-ink);
+    opacity: 0.1;
+  }
+}
